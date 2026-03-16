@@ -33,7 +33,7 @@ black = "*"
 mypy = "*"
 
 [tool.poetry.group.docs.dependencies]
-mkdocs-material = "^9.6.0"
+mkdocs-material = "^9.7.5"
 mkdocs-markdownextradata-plugin = "^0.2.6"
 # Needed to convert notebooks to markdown for inclusion in the MkDocs site
 jupyter = "*"
